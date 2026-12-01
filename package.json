@@ -1,0 +1,22 @@
+{
+  "name": "stratavisi-website",
+  "version": "1.0.0",
+  "description": "Stratavisi Digimart - Digital Marketing services for SMEs",
+  "private": true,
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "preview": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "stratavisi",
+    "digital-marketing",
+    "umkm"
+  ],
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1",
+    "@vercel/speed-insights": "^1.1.0"
+  },
+  "devDependencies": {},
+  "author": "Stratavisi Digimart",
+  "license": "ISC"
+}
